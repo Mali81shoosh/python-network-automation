@@ -13,7 +13,7 @@ do
     echo "Pinging $IP..."
     
     # Ping the IP once, wait max 2 seconds
-    if ping -n 1 -w 2000 "$IP" > /dev/null 2>&1; then
+    if ping -c 1 -w 2 "$IP" > /dev/null 2>&1; then
         echo "✅ SUCCESS: $IP is reachable."
     else
         echo "❌ ERROR: $IP is down or unreachable!"
